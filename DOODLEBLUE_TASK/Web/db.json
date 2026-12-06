@@ -1,0 +1,180 @@
+{
+  "students": [
+    {
+      "name": "JANANI N",
+      "email": "janani@gmail.com",
+      "department": "AI & DS",
+      "year": "4",
+      "cgpa": 8.47,
+      "id": "kB9evh3IBpA"
+    },
+    {
+      "name": "Sahana",
+      "email": "sahana@gmail.com",
+      "department": "computer science",
+      "year": "3",
+      "cgpa": 8.2,
+      "id": "hNsQy5ZlGu4"
+    },
+    {
+      "name": "Jaya",
+      "email": "jaya05@gmail.com",
+      "department": "CS",
+      "year": "2",
+      "cgpa": 9,
+      "id": "oZsm-8PeHBo"
+    },
+    {
+      "name": "sathya",
+      "email": "sathyasree@gmail.com",
+      "department": "AI & ML",
+      "year": "3",
+      "cgpa": 7.9,
+      "id": "5qTwRUXXWQQ"
+    },
+    {
+      "name": "Adam",
+      "email": "adam33@gmail.com",
+      "department": "ECE",
+      "year": "4",
+      "cgpa": 8.2,
+      "id": "BUlaxKUb9uo"
+    },
+    {
+      "name": "John Doe",
+      "email": "johny@gmail.com",
+      "department": "Cs",
+      "year": "3",
+      "cgpa": 8.27,
+      "id": "6VigQo9FiUc"
+    },
+    {
+      "name": "Charles Kiran",
+      "email": "Charly@gmail.com",
+      "department": "EEE",
+      "year": "2",
+      "cgpa": 6.98,
+      "id": "qgR8G7q0PG8"
+    },
+    {
+      "name": "SHIVA",
+      "email": "shiva04@gmail.com",
+      "department": "AI & DS",
+      "year": "4",
+      "cgpa": 9.09,
+      "id": "qxw-mybO1gM"
+    },
+    {
+      "name": "Priya",
+      "email": "priya13@gmail.com",
+      "department": "AI & DS",
+      "year": 3,
+      "cgpa": 8.21,
+      "id": "junt08pLDcg"
+    },
+    {
+      "name": "Meena",
+      "email": "meena94@gmail.com",
+      "department": "EEE",
+      "year": 2,
+      "cgpa": 6.97,
+      "id": "3S01e4E6vnA"
+    },
+    {
+      "name": "Geetha saran",
+      "email": "geethasaran@gmail.com",
+      "department": "CSE",
+      "year": 2,
+      "cgpa": 7.85,
+      "id": "VpwR_8NeMP0"
+    },
+    {
+      "name": "Dhivya Prabhakaran",
+      "email": "dhivyaprabha11@gmail.com",
+      "department": "ECE",
+      "year": 1,
+      "cgpa": 8.59,
+      "id": "hnenUukMpqQ"
+    }
+  ],
+  "teachers": [
+    {
+      "name": "Sara",
+      "email": "sara49@saec.ac.in",
+      "department": "CSBS",
+      "subject": "CS",
+      "id": "9WXURiyrr70"
+    },
+    {
+      "name": "priya",
+      "email": "priya@saec.ac.in",
+      "department": "IT",
+      "subject": "ML",
+      "id": "eDKrcYdncNE"
+    },
+    {
+      "name": "bavya",
+      "email": "bavya23@saec.ac.in",
+      "department": "AI",
+      "subject": "LAOT",
+      "id": "YQdr8OTWh8s"
+    },
+    {
+      "name": "Jhansi",
+      "email": "jansi87@saec.ac.in",
+      "department": "EEE",
+      "subject": "Python",
+      "id": "dGqICqAd2MA"
+    },
+    {
+      "name": "Sathya",
+      "email": "sathya@saec.ac.in",
+      "department": "AI & DS",
+      "subject": "Ds",
+      "id": "fuVdDPjT9vo"
+    },
+    {
+      "name": "Balachandran",
+      "email": "bala43@saec.ac.in",
+      "department": "CSE",
+      "subject": "Computational statistics",
+      "id": "d1tN0YdxWOM"
+    },
+    {
+      "name": "Balaji",
+      "email": "balaji@saec.ac.in",
+      "department": "AI & ML",
+      "subject": "Home Science",
+      "id": "9COMX4n54jk"
+    },
+    {
+      "name": "Soundarya",
+      "email": "soundarya@saec.ac.in",
+      "department": "EEE",
+      "subject": "DBMS",
+      "id": "7IcLgIe5FI4"
+    },
+    {
+      "name": "Neraikalai",
+      "email": "kalai686@saec.ac.in",
+      "department": "CSE",
+      "subject": "Home Science",
+      "id": "Ru9iJrXcbyQ"
+    },
+    {
+      "name": "Manonmani",
+      "email": "mano22@saec.ac.in",
+      "department": "IT",
+      "subject": "DPSD",
+      "id": "jmfBSJP6lG8"
+    },
+    {
+      "name": "Chandra sekar",
+      "email": "sekar@34saec.ac.in",
+      "department": "ML",
+      "subject": "Advanced ml",
+      "id": "T1vcWmZ0E9w"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
